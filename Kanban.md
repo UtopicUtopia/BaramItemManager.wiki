@@ -15,19 +15,19 @@ Kanban은 다음과 같은 철학을 갖고 있습니다.
 우리프로젝트에서는 [Waffle.io](https://waffle.io/Team-J11/BaramItemManager)를 통해 Kanban 보드를 관리합니다.
 ## 항목 설명
 ### Backlog
-Backlog는 우리가 해야 할 일의 목록을 적어놓는 곳입니다. <br>
-직접 개발할 기능, 연구, 버그 등 모든 할일을 적습니다. <br>
+Backlog는 우리가 해야 할 일의 목록을 적어놓는 곳입니다.  
+직접 개발할 기능, 연구, 버그 등 모든 할일을 적습니다.  
 작업자를 지정한후 Ready로 옮깁니다.
 
 ### Ready
-Ready는 Backlog에서 작업할 사용자가 정해 졌을때 이동되는 곳입니다.  <br>
+Ready는 Backlog에서 작업할 사용자가 정해 졌을때 이동되는 곳입니다.  
 작업자는 자기가 할일을 확인한 후 일을 시작할 때 In Progress로 옮깁니다.
 
 ### In Progress
-In Progress는 작업자가 현재 작업을 하고있을 때 이동되는 곳입니다. <br>
-이곳에서 모든 작업이 끝나면 코드리뷰를 받습니다. <br>
+In Progress는 작업자가 현재 작업을 하고있을 때 이동되는 곳입니다.  
+이곳에서 모든 작업이 끝나면 코드리뷰를 받습니다.  
 코드리뷰를 받은 후에 팀장이 In Progress를 Done으로 옮깁니다.
 
 ### Done
-Done은 In progress에서 코드리뷰를 마친후에 팀장이 옮깁니다. <br>
+Done은 In progress에서 코드리뷰를 마친후에 팀장이 옮깁니다.  
 Done 으로 옮겨진 issue는 자동으로 close 됩니다. 
