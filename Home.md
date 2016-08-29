@@ -3,6 +3,7 @@
 
 ## project Manager
 - [Git Branch Models](Git Branch Models)
+- [Kanban 보드] (Kanban)
 
 ## 개발
 - [GUI설계](GUI Design)
