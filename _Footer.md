@@ -1,1 +1,1 @@
-Copyright @copy 2016. Team. J11. All right reserved Team. J11
+Copyright @copy 2016. Team. J11. All right reserved.
