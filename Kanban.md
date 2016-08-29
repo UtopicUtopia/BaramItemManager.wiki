@@ -25,7 +25,7 @@ Ready는 Backlog에서 작업할 사용자가 정해 졌을때 이동되는 곳�
 
 ### In Progress
 In Progress는 작업자가 현재 작업을 하고있을 때 이동되는 곳입니다.  
-이곳에서 모든 작업이 끝나면 코드리뷰를 받습니다.  
+이곳에서 모든 작업이 끝나면 **Pull Request**를 하고, 코드리뷰를 받습니다.  
 코드리뷰를 받은 후에 팀장이 In Progress를 Done으로 옮깁니다.
 
 ### Done
